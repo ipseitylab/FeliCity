@@ -1,0 +1,40 @@
+{
+  "version": 3,
+  "id": "harbor.courtyard",
+  "entry": "harbor.square",
+  "modules": [
+    {
+      "id": "harbor.square",
+      "requires": ["harbor.corner"],
+      "instructions": [
+        {"op": "move", "x": -12, "z": -12},
+        {"op": "call", "module": "harbor.corner", "count": 4}
+      ]
+    },
+    {
+      "id": "harbor.corner",
+      "requires": [],
+      "instructions": [
+        {"op": "place", "kind": "lamp", "size": 5, "color": 4609381},
+        {"op": "push"},
+        {"op": "move", "x": 12, "z": 3},
+        {"op": "place", "kind": "tree", "size": 7},
+        {"op": "pop"},
+        {"op": "move", "x": 24},
+        {"op": "turn", "degrees": 90}
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "version": 1, "id": "harbor.english", "locale": "en", "direction": "ltr",
+      "namespace": "harbor.courtyard",
+      "messages": {"harbor.courtyard.title": {"pattern": "Courtyard with four lanterns", "args": {}}}
+    },
+    {
+      "version": 1, "id": "harbor.chinese", "locale": "zh-Hans", "direction": "ltr",
+      "namespace": "harbor.courtyard",
+      "messages": {"harbor.courtyard.title": {"pattern": "四灯庭院", "args": {}}}
+    }
+  ]
+}

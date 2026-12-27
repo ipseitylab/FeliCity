@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "inputs": ["snapshot","camera","display","assetPages","ui"],
+  "exports": ["presented","residencyFeedback"],
+  "passes": [
+    {"id":"R01","label":"锁定帧槽与相机原点","lane":"cpu","reads":["snapshot","camera","display","~residencyFeedback"],"writes":["scene","view","requests"]},
+    {"id":"R02","label":"驻留集与参数缓冲","lane":"blit","reads":["assetPages","requests"],"writes":["bindings"]},
+    {"id":"R03","label":"大气与频谱水面","lane":"compute","reads":["scene","view","~cloud"],"writes":["sky","cloud","waves"]},
+    {"id":"R04","label":"裁剪、分级、压紧与间接指令","lane":"compute","reads":["scene","view","~hiz","bindings"],"writes":["visible","casters","icb","residencyFeedback"]},
+    {"id":"R05","label":"级联阴影与可选光追结构","lane":"render","reads":["casters","bindings","view"],"writes":["shadows"]},
+    {"id":"R06","label":"深度与非抖动速度","lane":"render","reads":["icb","visible","bindings","view","~transforms","scene"],"writes":["depth","velocity","transforms"]},
+    {"id":"R07","label":"反向深度层次与环境遮蔽","lane":"compute","reads":["depth","view"],"writes":["hiz","ao"]},
+    {"id":"R08","label":"灯光分簇","lane":"compute","reads":["scene","view","depth"],"writes":["lights"]},
+    {"id":"R09","label":"不透明前向着色","lane":"render","reads":["icb","visible","bindings","depth","view","shadows","ao","lights","sky","scene"],"writes":["opaque"]},
+    {"id":"R10","label":"反射、折射、透明与体积雾","lane":"render","reads":["opaque","hiz","depth","sky","cloud","waves","scene","view","velocity","lights","bindings"],"writes":["hdr","motion","reactive"]},
+    {"id":"R11","label":"MetalFX 时域或空间重建","lane":"compute","reads":["depth","motion","hdr","reactive","view","~history"],"writes":["scaled","history"]},
+    {"id":"R12","label":"景深、泛光、色调与调色","lane":"compute","reads":["scaled","depth","view","bindings"],"writes":["graded"]},
+    {"id":"R13","label":"原生分辨率界面与呈现","lane":"present","reads":["graded","ui","display"],"writes":["presented"]}
+  ]
+}

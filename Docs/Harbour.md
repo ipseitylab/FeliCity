@@ -1,0 +1,9 @@
+# FeliCity 主菜单背景
+
+[Harbour.png](../Sources/Felicity/Resources/Harbour.png) 使用内置 image_gen 生成。文字和操作界面由 SwiftUI 实时绘制。以下为生成提示词。
+
+```text
+Use case: stylized-concept
+Asset type: a single full-bleed 16:10 landscape wallpaper, high resolution original hero painting for a premium Mac city-building game. Absolutely NO text, logos, frames, graphic overlays or UI.
+An elegant and aspirational coastal metropolis at the magic hour just after sunset, from a high hillside overlooking a luminous winding bay. On the right third only: an iconic cluster of slim, beautifully designed contemporary glass towers, a few warmly lit windows, botanical terraces, and finely modeled tree-lined neighborhoods following waterfront promenades. A graceful white cable-stayed bridge sweeps from the bottom center toward the city on the right, fine amber threads of headlights and tiny vehicles. A tiny white ferry stitches a delicate wake into the water. The LEFT 42 percent is calm, understated and considerably darker: deep petrol blue water, a cool hazy layered blue mountain silhouette, few details, space where we will later set white type. At upper right a luminous thin ribbon of apricot, coral and pale gold on the horizon, rising into soft lavender then saturated blue twilight sky with a few cinematic sweeping wisps of cloud, their reflection shimmering below in the bay. Distinctive sense of scale and enticing depth. Keep the skyline inside the safe crop. Wide perspective, horizon one third from the top. Luxurious art direction, elegant controlled color and light, crisp detailed 3D matte illustration with subtly simplified precise architecture and a little painterly atmospheric softness, physically believable, peaceful and vivid like a beautifully crafted game box cover. No collage, no labels, no lens flares, no fantasy or sci-fi, no heavy noise, no people in foreground.
+```

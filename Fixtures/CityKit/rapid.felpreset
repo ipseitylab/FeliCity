@@ -1,0 +1,52 @@
+{
+  "api": 1,
+  "id": "studio.river.rapid",
+  "names": {
+    "zh-Hans": "高架快线 · 救援共享",
+    "en": "Rapid deck with emergency access"
+  },
+  "editor": "road",
+  "settings": {
+    "class": "avenue",
+    "profile": "bridge",
+    "elevation": "11",
+    "mode": "engineered",
+    "trees": "false",
+    "barrier": "true"
+  },
+  "strips": [
+    {
+      "kind": "brtPlatform",
+      "direction": -1
+    },
+    {
+      "kind": "brtLane",
+      "direction": -1,
+      "speed": 75,
+      "allow": [
+        "brtBus",
+        "rescue"
+      ],
+      "paint": 9583666
+    },
+    {
+      "kind": "shoulder",
+      "direction": 1,
+      "widthCM": 82
+    },
+    {
+      "kind": "brtLane",
+      "direction": 1,
+      "speed": 75,
+      "allow": [
+        "brtBus",
+        "rescue"
+      ],
+      "paint": 9583666
+    },
+    {
+      "kind": "brtPlatform",
+      "direction": 1
+    }
+  ]
+}

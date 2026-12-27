@@ -1,0 +1,12 @@
+{
+  "citizen":  {"triangles":[2800,960,240,2],  "bones":32, "materials":2,"textureKiB":512},
+  "vehicle":  {"triangles":[5200,1600,400,12],"bones":12, "materials":3,"textureKiB":1024},
+  "tree":     {"triangles":[1800,600,120,4],  "bones":0,  "materials":2,"textureKiB":512},
+  "prop":     {"triangles":[480,160,48,8],    "bones":0,  "materials":1,"textureKiB":128},
+  "low":      {"triangles":[4500,1500,360,12],"bones":0,  "materials":3,"textureKiB":2048},
+  "medium":   {"triangles":[9000,3000,720,24],"bones":0,  "materials":4,"textureKiB":4096},
+  "high":     {"triangles":[18000,6000,1400,48],"bones":0,"materials":4,"textureKiB":8192},
+  "landmark": {"triangles":[48000,16000,3800,96],"bones":8,"materials":6,"textureKiB":16384},
+  "network":  {"triangles":[2048,704,176,16], "bones":8,  "materials":3,"textureKiB":1024},
+  "decal":    {"triangles":[16,8,4,2],        "bones":0,  "materials":1,"textureKiB":256}
+}

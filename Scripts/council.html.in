@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>澄湾的一天 · FeliCity</title>
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f3f5f6,#141619);--card:light-dark(#fff,#202329);--ink:light-dark(#19252c,#eff1f3);--hint:light-dark(#51626d,#bbc4cd);--rule:color-mix(in srgb,var(--ink) 12%,transparent);--a:light-dark(#046d67,#51d5bf);--b:light-dark(#2468b7,#6badff);--c:light-dark(#ae6613,#f8b359);--d:light-dark(#7753bd,#b793ff);--back:color-mix(in srgb,var(--a) 10%,var(--card))}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.55 -apple-system,BlinkMacSystemFont,'PingFang SC',system-ui,sans-serif;font-variant-numeric:tabular-nums;font-feature-settings:'tnum'}
+main{width:min(1056px,94vw);margin:0 auto;padding:30px 0 52px}
+h1,h2,h3,figure,p{margin:0}
+header>div,.row,aside,figcaption,.name,.line,.legend,.key{display:flex;align-items:center;justify-content:space-between;gap:8px}
+small,.eyebrow,figcaption,p,footer{font-size:13px;color:var(--hint)}
+.eyebrow{font-weight:600;letter-spacing:.04em}
+h1{font-size:clamp(27px,3.8vw,40px);letter-spacing:-.036em;line-height:1.24;font-weight:680;margin:14px 0 8px}
+h2{font-size:18px;letter-spacing:-.02em;font-weight:650}
+h3{font-size:14px;font-weight:600}
+output,b{font-weight:630}
+kbd{padding:1px 5px;border-radius:5px;background:var(--card);border:1px solid var(--rule);font:inherit}
+aside{margin:23px 0 14px}
+label{display:flex;align-items:center;gap:9px;min-height:44px;font-size:15px}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:5px 21px}
+input{accent-color:var(--a)}
+input[type=checkbox]{width:19px;height:19px;margin:0}
+select{font:inherit;color:var(--ink);padding:7px 8px;background:var(--card);border:1px solid var(--rule);border-radius:9px;min-height:42px}
+article,.plot{background:var(--card);padding:23px;border-radius:20px}
+.grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;margin:16px 0}
+.plot{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:32px}
+figure{margin:17px 0 14px}
+.rail{margin-top:4px;background:var(--paper);border-radius:6px;overflow:hidden;display:flex;height:24px}
+.rail i{display:block}
+.rail i+i:not([style*="width: 0%"]){box-shadow:inset 1px 0 var(--card)}
+.legend{justify-content:flex-start;gap:10px 18px;font-size:12px;color:var(--hint);flex-wrap:wrap}
+.key{gap:5px;justify-content:flex-start;flex-wrap:wrap}
+.key i{display:inline-block;height:10px;width:10px;border-radius:3px}
+.totals{display:grid;gap:7px;grid-template-columns:repeat(4,1fr);margin-top:15px}
+.totals b{display:block;font-size:22px;letter-spacing:-.02em}
+ins{text-decoration:none;color:var(--a)}
+.box{border-left:1px solid var(--rule);padding-left:26px}
+.box b{font-size:26px;letter-spacing:-.03em}
+.line{margin-top:12px}
+.line span{font-size:13px;color:var(--hint)}
+.caption{margin-top:9px}
+.flag{font-size:12px;font-weight:500;background:var(--back);color:var(--a);border-radius:7px;padding:3px 7px}
+table{width:100%;font-size:14px;border-spacing:0;margin-top:12px;text-align:right}
+td,th{padding:9px 0 9px 6px;border-bottom:1px solid var(--rule);white-space:nowrap}
+th{font-weight:500;font-size:12px;color:var(--hint)}
+td:first-child,th:first-child{text-align:left;padding-left:0;white-space:normal}
+td:nth-child(3){font-weight:600}
+td:nth-child(4){color:var(--a)}
+footer{padding:9px 3px}
+footer p+p{margin-top:6px}
+@media(max-width:880px){.grid{grid-template-columns:1fr}.plot{gap:20px}aside{align-items:flex-start;flex-direction:column}}
+@media(max-width:685px){.plot{grid-template-columns:1fr}.box{border-top:1px solid var(--rule);border-left:0;padding:16px 0 0}.plot,article{padding:18px 14px;border-radius:15px}main{padding:22px 0}table{font-size:13px}header>div{flex-wrap:wrap}aside{margin:12px 0}.grid{gap:12px}.name{align-items:baseline}.totals{grid-template-columns:repeat(2,1fr)}.line b{font-size:22px}}
+@media(max-width:410px){.wide{display:none}td,th{padding-left:3px;font-size:12px}.flag{font-size:11px}.row{flex-wrap:wrap}}
+</style>
+<main>
+<header>
+<div><b>FeliCity <span class="eyebrow">　/　澄湾</span></b><small>__VERSION__　·　市政实验</small></div>
+<h1>澄湾的一天</h1>
+<p>同一座城市，四种政策组合。从早上 6 点开始，让 __PEOPLE__ 名居民照常通勤。</p>
+</header>
+<aside>
+<fieldset aria-label="本组政策">
+<label><input type="checkbox" id="guest" checked>外地网约车准入</label>
+<label><input type="checkbox" id="security">地铁安检</label>
+</fieldset>
+<label>观察时刻 <select id="clock"></select></label>
+</aside>
+<section aria-live="polite" aria-atomic="false">
+<div class="plot">
+<div>
+<div class="row"><h2>网约车完单</h2><span class="flag" id="elapsed"></span></div>
+<div id="orders"></div>
+<div class="legend" id="keys"></div>
+<div class="totals" id="totals"></div>
+</div>
+<div class="box">
+<div class="row"><h2>当小时调度</h2><small>本组 / 基准</small></div>
+<div id="hourly"></div>
+<p class="caption">接单看派车的时刻，完单看车辆送达的时刻。计价指数以 100 为基准。无接单时不显示价格。</p>
+</div>
+</div>
+<div class="grid">
+<article><div class="row"><h2>车费和税收</h2><small>累计金额，元</small></div>
+<table><thead><tr><th>项目</th><th>基准</th><th>本组</th><th>差值</th></tr></thead><tbody id="money"></tbody></table>
+<p class="caption">本地司机净收入扣除了运营支出与代扣税款。表中只统计网约订单的相关税款。</p></article>
+<article><div class="row"><h2>就业与市政</h2><small>观察时刻</small></div>
+<table><thead><tr><th>项目</th><th>基准</th><th>本组</th><th>差值</th></tr></thead><tbody id="posts"></tbody></table>
+<p class="caption">全市在岗人数含安检员。警车数为安排到站的车辆。市库变化还包含其他正常收支。</p></article>
+</div>
+</section>
+<footer>
+<p>基准组关闭两项政策。数据来自 Council.fel 的四次独立运行，各取 12 个整点，金额从分换算。不同城市、需求和发车安排会改变结果。切换此处的选项只查看记录。</p>
+<p>要亲自尝试，先手动保存当前城市，用 <kbd>⌘O</kbd> 打开 Council.fel，暂停后按 <kbd>C</kbd> 调整政策，再按空格继续。每次对照都从同一个原文件开始。</p>
+</footer>
+<noscript>请打开同一套试玩资料中的 Policy.csv 查看四组数据。</noscript>
+</main>
+<script>
+(()=>{
+const cases=__TRIALS__;
+const $=id=>document.getElementById(id);
+const form=[$("guest"),$("security"),$("clock")], stamp=h=>String(h).padStart(2,"0")+":00";
+const kinds=["本地私家车","外地车辆","自动驾驶","网约出租车"], color=["var(--a)","var(--b)","var(--c)","var(--d)"];
+const names=["均关闭","仅外地车","仅安检","同时开放"];
+const format=(n,dec=0)=>n.toLocaleString("zh-CN",{minimumFractionDigits:dec,maximumFractionDigits:dec});
+const cell=(v,cash)=>format(cash?v/100:v,cash?2:0);
+const clock=form[2];
+const base=cases[names[0]];
+const max=Math.max(1,...Object.values(cases).flat().map(r=>r[11]));
+base.forEach((r,i)=>clock.add(new Option((r[1]>=18?"次日 ":"今天 ")+stamp(r[2]),i)));
+clock.value=base.length-1;
+$("keys").innerHTML=kinds.map((k,i)=>'<span class="key"><i style="background:'+color[i]+'"></i>'+k+'</span>').join("");
+function show(){
+ const group=Number(form[0].checked)+2*Number(form[1].checked),t=Number(clock.value);
+ const main=cases[names[group]][t],ref=base[t];
+ $("elapsed").textContent="累计 "+main[1]+" 小时";
+ function bar(row,name){
+   const info=kinds.map((k,i)=>k+" "+row[i+12]).join("，");
+   return '<figure><div class="name"><h3>'+name+'</h3><b>'+row[11]+' 单</b></div><div role="img" aria-label="'+info+'" class="rail">'+kinds.map((k,i)=>'<i style="background:'+color[i]+';width: '+(row[12+i]/max*100)+'%"></i>').join("")+'</div></figure>';
+ }
+ $("orders").innerHTML=bar(ref,"基准 · 均关闭")+bar(main,"本组 · "+names[group]);
+ $("totals").innerHTML=kinds.map((k,i)=>'<div><small>'+k+'</small><b>'+main[12+i]+'</b><small>基准 '+ref[12+i]+'</small></div>').join("");
+ function line(label,value,other){
+   return '<div class="line"><span>'+label+'</span><div><b>'+value+'</b> <small> / '+other+'</small></div></div>';
+ }
+ const rate=(r,a,b)=>r[b]?r[a]+"／"+r[b]:"无呼叫";
+ $("hourly").innerHTML=line("接单／呼叫",rate(main,23,22),rate(ref,23,22))+line("偏远接单／呼叫",rate(main,28,27),rate(ref,28,27))+line("在线外地车",main[25],ref[25])+line("在线本地车",main[26],ref[26])+line("平均计价指数",main[23]?main[24]:"—",ref[23]?ref[24]:"—")+line("活动客流接单",main[29],ref[29]);
+ const side=(key,rows)=>$(key).innerHTML=rows.map(([name,k,cash])=>{
+   const delta=main[k]-ref[k];
+   return '<tr><td>'+name+'</td><td>'+cell(ref[k],cash)+'</td><td>'+cell(main[k],cash)+'</td><td>'+(delta>0?"+":"")+cell(delta,cash)+'</td></tr>';
+ }).join("");
+ side("money",[["乘客实付",16,1],["本地司机净收入",17,1],["外地司机净收入",20,1],["代扣所得税",18,1],["消费税",19,1],["分账差额",21,1]]);
+ side("posts",[["全市在岗",4],["安检岗位",6],["安检到岗",7],["安排警车",9],["本时工资（元）",8,1],["设备日费（元）",10,1]]);
+ const delta=main[5]-ref[5];
+ $("posts").insertAdjacentHTML("beforeend",'<tr><td colspan="4"><div class="row"><span>市库与基准相差</span><b>'+(delta>0?"+":"")+cell(delta,1)+' 元</b></div></td></tr>');
+}
+form.forEach(el=>el.addEventListener("change",show));show();
+})();
+</script>
+</html>

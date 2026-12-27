@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "inputs": ["commands", "seed", "tick", "assets"],
+  "exports": ["snapshot", "audit", "notifications"],
+  "passes": [
+    {"id":"S01","label":"校验命令与空间编辑","lane":"cpu","reads":["commands","assets","~policy","~parcels","~treasury","~graph","~damage","~water","~progress"],"writes":["edits","orders","policy"]},
+    {"id":"S02","label":"天文、气象与灾害源","lane":"cpu","reads":["seed","tick","~weather","~fields","~terrain"],"writes":["weather","forcing"]},
+    {"id":"S03","label":"地形、路网与分区编译","lane":"cpu","reads":["edits","assets","~graph","~parcels","~facilities","~terrain","policy"],"writes":["graph","parcels","terrain","facilities"]},
+    {"id":"S04","label":"浅水、积雪与地下水","lane":"compute","reads":["terrain","weather","forcing","~water","~terrain","~withdrawals","~discharge","~utility","~damage","facilities"],"writes":["water","waterBalance","delivered"]},
+    {"id":"S05","label":"污染、火势与空间传播","lane":"compute","reads":["weather","water","terrain","parcels","~emissions","~flows","~fields","~response","forcing"],"writes":["fields"]},
+    {"id":"S06","label":"灾损、预警与事件日程","lane":"cpu","reads":["fields","forcing","water","facilities","policy","~damage","~response","~precincts","tick","~progress","~events","seed"],"writes":["damage","events"]},
+    {"id":"S07","label":"公用网络与资源配给","lane":"cpu","reads":["graph","facilities","damage","weather","water","delivered","policy","~loads","~stocks","~utility","~emissions","~flows"],"writes":["utility","withdrawals","discharge","utilityUse"]},
+    {"id":"S08","label":"公共服务调度与疏散","lane":"cpu","reads":["graph","facilities","events","utility","policy","~needs","~flows","~response","~arrivals"],"writes":["response","dispatch"]},
+    {"id":"S09","label":"地价、租金与用地需求","lane":"compute","reads":["fields","parcels","response","utility","policy","~flows","~market","~value","~population","graph","facilities","~demand"],"writes":["value","demand"]},
+    {"id":"S10","label":"居民生命周期与出行意向","lane":"cpu","reads":["seed","tick","weather","events","fields","value","demand","response","utility","parcels","~people","~accounts","~jobs","~arrivals","~needs","policy","~progress","~population"],"writes":["people","population","needs","trips","cohortBalance"]},
+    {"id":"S11","label":"园区、旅游、航空与赛事","lane":"cpu","reads":["population","events","policy","value","facilities","weather","utility","~precincts","~arrivals","~market","~visits","~accounts"],"writes":["precincts","visits","tickets"]},
+    {"id":"S12","label":"招聘、生产、交易与仓储","lane":"cpu","reads":["people","needs","precincts","utilityUse","value","facilities","policy","~arrivals","~stocks","~market","~jobs","~accounts","weather","~cargo","parcels","demand","~flows","~freight"],"writes":["jobs","market","stocks","freight","invoices","loads","materialBalance"]},
+    {"id":"S13","label":"运力、线路、路径与车位预订","lane":"cpu","reads":["visits","trips","dispatch","freight","graph","policy","damage","weather","~flows","~parking","~routes","~vehicles","seed","tick","facilities","~arrivals"],"writes":["routes","manifest"]},
+    {"id":"S14","label":"空间哈希与局部避让","lane":"compute","reads":["routes","graph","~vehicles","weather","~flows","manifest","~parking"],"writes":["motion"]},
+    {"id":"S15","label":"信号、车流、桥梁与交付","lane":"cpu","reads":["motion","manifest","graph","weather","~flows","~parking","~vehicles","~cargo","response","seed","tick","policy"],"writes":["vehicles","flows","arrivals","parking","cargo","fares"]},
+    {"id":"S16","label":"排放、废物与热源清单","lane":"cpu","reads":["flows","loads","stocks","population","utilityUse","facilities","damage"],"writes":["emissions"]},
+    {"id":"S17","label":"家庭、企业与市政双重记账","lane":"cpu","reads":["population","orders","policy","invoices","tickets","fares","response","utility","~accounts","~treasury","market","~progress","tick","facilities","parcels","stocks","jobs","needs","~market","people","~population"],"writes":["accounts","treasury","cashBalance","progress"]},
+    {"id":"S18","label":"对账、提交、通知与快照","lane":"cpu","reads":["cashBalance","materialBalance","cohortBalance","waterBalance","treasury","population","emissions","vehicles","cargo","flows","people","precincts","damage","market","graph","terrain","facilities","events","fields","value","water","weather","utility","accounts","progress","parcels","policy","routes","tick","jobs","stocks","arrivals","parking","response","needs","loads","withdrawals","discharge","demand"],"writes":["snapshot","audit","notifications"]}
+  ]
+}

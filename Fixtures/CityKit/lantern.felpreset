@@ -1,0 +1,17 @@
+{
+  "api": 1,
+  "id": "studio.river.lantern",
+  "names": {
+    "zh-Hans": "澄光中心",
+    "en": "Lantern Centre"
+  },
+  "editor": "building",
+  "settings": {
+    "use": "office",
+    "edition": "regional",
+    "jobs": "276",
+    "level": "3",
+    "finish": "glass"
+  },
+  "modelKey": "facade"
+}

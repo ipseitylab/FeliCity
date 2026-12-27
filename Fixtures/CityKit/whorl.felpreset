@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "studio.river.whorl",
+  "names": {
+    "zh-Hans": "多向涡轮立交",
+    "en": "Turbine interchange"
+  },
+  "editor": "interchange",
+  "settings": {
+    "design": "crossTurbine",
+    "rise": "10",
+    "radius": "360"
+  }
+}

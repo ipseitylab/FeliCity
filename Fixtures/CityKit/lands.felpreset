@@ -1,0 +1,12 @@
+{
+  "api": 1,
+  "id": "studio.river.lands",
+  "names": {
+    "zh-Hans": "区位与地价",
+    "en": "Land values"
+  },
+  "editor": "information",
+  "settings": {
+    "layer": "parcelPrice"
+  }
+}

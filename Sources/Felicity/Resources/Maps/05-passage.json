@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "id": "org.felicity.passage",
+  "names": {
+    "en": "Twin Straits",
+    "zh-Hans": "双海峡"
+  },
+  "form": "strait",
+  "seed": 588,
+  "latitude": -36,
+  "rainfall": 0.88,
+  "relief": 1.02,
+  "seaLevel": 0,
+  "canopy": 0.94,
+  "architecture": "glass",
+  "start": [
+    -430,
+    -30
+  ],
+  "layout": {
+    "pattern": "fan",
+    "center": [
+      -501,
+      -91
+    ],
+    "degrees": -8,
+    "spacing": 114,
+    "boroughs": [
+      "glass",
+      "american",
+      "heritage",
+      "coastal"
+    ],
+    "transit": true,
+    "blocks": 9
+  },
+  "routes": [
+    {
+      "mode": "powerTie",
+      "points": [
+        [
+          -16380,
+          -91
+        ],
+        [
+          -501,
+          -91
+        ]
+      ],
+      "capacity": 120,
+      "entering": true,
+      "exiting": true
+    },
+    {
+      "mode": "pipeTie",
+      "points": [
+        [
+          -501,
+          -16380
+        ],
+        [
+          -501,
+          -91
+        ]
+      ],
+      "capacity": 100,
+      "entering": true,
+      "exiting": true
+    }
+  ],
+  "heights": 0,
+  "minimum": -10,
+  "maximum": 200,
+  "climate": "Cf"
+}

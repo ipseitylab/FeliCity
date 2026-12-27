@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "org.felicity.delta",
+  "names": {
+    "en": "Saltwater Delta",
+    "zh-Hans": "潮汐三角洲"
+  },
+  "form": "estuary",
+  "seed": 950,
+  "latitude": 22,
+  "rainfall": 1.56,
+  "relief": 0.91,
+  "seaLevel": 0,
+  "canopy": 1.08,
+  "architecture": "asian",
+  "start": [
+    -470,
+    0
+  ],
+  "layout": {
+    "pattern": "orthogonal",
+    "center": [
+      -3750,
+      -4100
+    ],
+    "degrees": -9,
+    "spacing": 126,
+    "boroughs": [],
+    "transit": true,
+    "blocks": 0
+  },
+  "routes": [
+    {
+      "mode": "passengerRail",
+      "points": [
+        [
+          -3150,
+          -16378
+        ],
+        [
+          -2440,
+          -5600
+        ],
+        [
+          -1790,
+          -1920
+        ],
+        [
+          -1490,
+          -650
+        ]
+      ],
+      "capacity": 100,
+      "entering": true,
+      "exiting": true
+    },
+    {
+      "mode": "seaLane",
+      "points": [
+        [
+          150,
+          16378
+        ],
+        [
+          200,
+          13700
+        ],
+        [
+          290,
+          12000
+        ]
+      ],
+      "capacity": 110,
+      "entering": true,
+      "exiting": true
+    }
+  ],
+  "heights": 0,
+  "minimum": -10,
+  "maximum": 200,
+  "climate": "Am"
+}

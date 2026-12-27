@@ -1,0 +1,18 @@
+{
+  "api": 1,
+  "id": "studio.river.greenworks",
+  "names": {
+    "zh-Hans": "电气化精密工业园",
+    "en": "Electrified production"
+  },
+  "editor": "district",
+  "settings": {
+    "use": "works",
+    "method": "zonePolygon",
+    "focus": "digitalChain",
+    "line": "electricLine",
+    "waterLoop": "true",
+    "byproductRecovery": "true",
+    "purchasing": "districtContracts"
+  }
+}

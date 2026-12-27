@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "studio.river.walk",
+  "names": {
+    "zh-Hans": "街景漫游",
+    "en": "Street walk"
+  },
+  "editor": "camera",
+  "settings": {
+    "mode": "walk",
+    "pitch": "-4",
+    "fov": "64"
+  }
+}

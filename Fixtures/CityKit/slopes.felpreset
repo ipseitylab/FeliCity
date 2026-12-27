@@ -1,0 +1,13 @@
+{
+  "api": 1,
+  "id": "studio.river.slopes",
+  "names": {
+    "zh-Hans": "缓坡过渡",
+    "en": "Soften banks"
+  },
+  "editor": "terrain",
+  "settings": {
+    "brush": "soften",
+    "radius": "46"
+  }
+}

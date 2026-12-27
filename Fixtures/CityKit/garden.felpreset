@@ -1,0 +1,15 @@
+{
+  "api": 1,
+  "id": "studio.river.garden",
+  "names": {
+    "zh-Hans": "里弄小区",
+    "en": "Courtyard homes"
+  },
+  "editor": "district",
+  "settings": {
+    "use": "apartment",
+    "method": "streetBlock",
+    "edition": "district",
+    "pattern": "housingCourt"
+  }
+}

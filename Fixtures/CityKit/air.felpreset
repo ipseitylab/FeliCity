@@ -1,0 +1,13 @@
+{
+  "api": 1,
+  "id": "studio.river.air",
+  "names": {
+    "zh-Hans": "四跑道国际枢纽",
+    "en": "Metropolitan hub"
+  },
+  "editor": "airport",
+  "settings": {
+    "scale": "metroField",
+    "bearing": "12"
+  }
+}

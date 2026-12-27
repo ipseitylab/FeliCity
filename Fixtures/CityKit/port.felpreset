@@ -1,0 +1,13 @@
+{
+  "api": 1,
+  "id": "studio.river.port",
+  "names": {
+    "zh-Hans": "深水港",
+    "en": "Ocean terminal"
+  },
+  "editor": "harbor",
+  "settings": {
+    "module": "oceanTerminal",
+    "bearing": "30"
+  }
+}

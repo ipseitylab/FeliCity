@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "id": "org.felicity.reef",
+  "names": {
+    "en": "Coral Roads",
+    "zh-Hans": "珊瑚环礁"
+  },
+  "form": "lagoon",
+  "seed": 322,
+  "latitude": 15,
+  "rainfall": 1.16,
+  "relief": 0.67,
+  "seaLevel": -0.7,
+  "canopy": 1.1,
+  "architecture": "coastal",
+  "start": [
+    -3400,
+    350
+  ],
+  "layout": {
+    "pattern": "fan",
+    "center": [
+      -3400,
+      350
+    ],
+    "degrees": -18,
+    "spacing": 121,
+    "boroughs": [],
+    "transit": true,
+    "blocks": 0
+  },
+  "routes": [
+    {
+      "mode": "seaLane",
+      "points": [
+        [
+          16378,
+          4560
+        ],
+        [
+          9100,
+          2550
+        ],
+        [
+          7200,
+          2270
+        ],
+        [
+          5030,
+          1860
+        ],
+        [
+          2060,
+          560
+        ]
+      ],
+      "capacity": 160,
+      "entering": true,
+      "exiting": true
+    },
+    {
+      "mode": "airCorridor",
+      "points": [
+        [
+          -6500,
+          -16378
+        ],
+        [
+          -4200,
+          -3820
+        ]
+      ],
+      "capacity": 90,
+      "entering": true,
+      "exiting": true
+    }
+  ],
+  "heights": 0,
+  "minimum": -10,
+  "maximum": 200,
+  "climate": "As"
+}

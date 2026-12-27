@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "org.felicity.crater",
+  "names": {
+    "en": "Cinder Lake",
+    "zh-Hans": "火山口湖"
+  },
+  "form": "caldera",
+  "seed": 9173,
+  "latitude": 48,
+  "rainfall": 0.95,
+  "relief": 1.19,
+  "seaLevel": 0,
+  "canopy": 0.92,
+  "architecture": "european",
+  "start": [
+    2150,
+    820
+  ],
+  "layout": {
+    "pattern": "terrace",
+    "center": [
+      2150,
+      820
+    ],
+    "degrees": 32,
+    "spacing": 118,
+    "boroughs": [],
+    "transit": true,
+    "blocks": 0
+  },
+  "routes": [
+    {
+      "mode": "passengerRail",
+      "points": [
+        [
+          16378,
+          600
+        ],
+        [
+          10050,
+          660
+        ],
+        [
+          6220,
+          880
+        ],
+        [
+          3760,
+          920
+        ]
+      ],
+      "capacity": 110,
+      "entering": true,
+      "exiting": true
+    },
+    {
+      "mode": "powerTie",
+      "points": [
+        [
+          2500,
+          -16378
+        ],
+        [
+          2500,
+          -4620
+        ]
+      ],
+      "capacity": 125,
+      "entering": true,
+      "exiting": true
+    }
+  ],
+  "heights": 0,
+  "minimum": -10,
+  "maximum": 200,
+  "climate": "Ds"
+}

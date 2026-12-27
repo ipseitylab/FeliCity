@@ -1,0 +1,14 @@
+{
+  "api": 1,
+  "id": "studio.river.express",
+  "names": {
+    "zh-Hans": "快速公交 · 双侧车门",
+    "en": "Dual-door BRT"
+  },
+  "editor": "transit",
+  "settings": {
+    "mode": "brt",
+    "vehicle": "brtExpress",
+    "paint": "11417891"
+  }
+}

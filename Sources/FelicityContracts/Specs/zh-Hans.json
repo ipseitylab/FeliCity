@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "city.zh-hans",
+  "locale": "zh-Hans",
+  "namespace": "city",
+  "direction": "ltr",
+  "messages": {
+    "city.street.bollard.name": {"pattern":"步行区隔离柱","args":{}},
+    "city.fiscal.founding": {"pattern":"市政资金不限","args":{}},
+    "city.fiscal.accountable": {"pattern":"城市已进入预算管理阶段，过渡资金 {grant} 已到账。","args":{"grant":"money"}},
+    "city.fiscal.projected": {"pattern":"预计每日收支净额 {net}","args":{"net":"money"}},
+    "city.population": {"pattern":"{count, plural, =0 {暂无居民} other {# 位居民}}","args":{"count":"integer"}},
+    "city.save.recovered": {"pattern":"已恢复{city}的上一份存档。","args":{"city":"text"}},
+    "city.asset.missing": {"pattern":"{count, plural, other {缺少 # 项资产}}","args":{"count":"integer"}},
+    "city.advisor.ready": {"pattern":"{role, select, engineer {工程师} other {顾问}}已就绪。","args":{"role":"select"}}
+  }
+}

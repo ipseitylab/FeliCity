@@ -1,0 +1,701 @@
+{
+  "api" : 1,
+  "editors" : {
+    "airport" : {
+      "bearing" : {
+        "maximum" : 360,
+        "minimum" : -180
+      },
+      "scale" : {
+        "choices" : [
+          "cityField",
+          "twinField",
+          "metroField"
+        ]
+      }
+    },
+    "building" : {
+      "edition" : {
+        "choices" : [
+          "local",
+          "district",
+          "regional"
+        ]
+      },
+      "finish" : {
+        "choices" : [
+          "stone",
+          "clinker",
+          "metal",
+          "glass",
+          "tiles",
+          "wood"
+        ]
+      },
+      "homes" : {
+        "maximum" : 2000,
+        "minimum" : 0
+      },
+      "jobs" : {
+        "maximum" : 3000,
+        "minimum" : 0
+      },
+      "level" : {
+        "maximum" : 5,
+        "minimum" : 1
+      },
+      "lock" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "protect" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "use" : {
+        "choices" : [
+          "cottage",
+          "rowhouse",
+          "apartment",
+          "mixed",
+          "affordable",
+          "tower",
+          "eco",
+          "retail",
+          "department",
+          "hotel",
+          "leisure",
+          "organic",
+          "works",
+          "warehouse",
+          "office",
+          "corporate",
+          "tech",
+          "finance",
+          "park",
+          "school",
+          "clinic",
+          "police",
+          "fire",
+          "garbage",
+          "waterworks",
+          "power",
+          "solar",
+          "station",
+          "transformer",
+          "telecom",
+          "heating",
+          "treatment",
+          "maintenance",
+          "garage",
+          "port",
+          "wind",
+          "post",
+          "university",
+          "stadium",
+          "airport",
+          "shelter",
+          "bank",
+          "hospital",
+          "traumaBase",
+          "cemetery",
+          "crematorium",
+          "fireBase",
+          "forestWatch",
+          "policeHQ",
+          "courthouse",
+          "jail",
+          "prison",
+          "middleSchool",
+          "college",
+          "welfareCenter",
+          "snowDepot",
+          "postHub",
+          "servicePoint",
+          "taxiStand",
+          "disasterResponse",
+          "quakeStation",
+          "offshoreBuoy",
+          "weatherRadar",
+          "observatory",
+          "evacuationHub",
+          "artMuseum",
+          "operaHouse",
+          "publicLibrary",
+          "scienceCentre",
+          "kindergarten",
+          "seniorHigh",
+          "civicHall",
+          "legalAid",
+          "cityHall",
+          "financeBureau",
+          "prosecutorGeneral",
+          "prosecutorOffice"
+        ]
+      }
+    },
+    "camera" : {
+      "fov" : {
+        "maximum" : 90,
+        "minimum" : 24
+      },
+      "mode" : {
+        "choices" : [
+          "orbit",
+          "walk",
+          "free"
+        ]
+      },
+      "pitch" : {
+        "maximum" : 89,
+        "minimum" : -85
+      },
+      "range" : {
+        "maximum" : 24000,
+        "minimum" : 8
+      },
+      "yaw" : {
+        "maximum" : 360,
+        "minimum" : -360
+      }
+    },
+    "campus" : {
+      "diameter" : {
+        "maximum" : 1400,
+        "minimum" : 100
+      },
+      "shape" : {
+        "choices" : [
+          "campusPolygon",
+          "campusBrush",
+          "campusRectangle"
+        ]
+      },
+      "type" : {
+        "choices" : [
+          "medicalPark",
+          "polytechnic",
+          "artsInstitute",
+          "universityPark",
+          "airPortCity"
+        ]
+      }
+    },
+    "district" : {
+      "byproductRecovery" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "edition" : {
+        "choices" : [
+          "local",
+          "district",
+          "regional"
+        ]
+      },
+      "flueFilter" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "focus" : {
+        "choices" : [
+          "mealsChain",
+          "refreshmentsChain",
+          "medicalChain",
+          "homeChain",
+          "digitalChain",
+          "carChain",
+          "buildingChain",
+          "evChain",
+          "phoneChain",
+          "repairChain"
+        ]
+      },
+      "line" : {
+        "choices" : [
+          "traditionalLine",
+          "precisionLine",
+          "electricLine"
+        ]
+      },
+      "method" : {
+        "choices" : [
+          "singleParcel",
+          "streetSide",
+          "zoneBrush",
+          "zonePolygon",
+          "streetBlock"
+        ]
+      },
+      "pattern" : {
+        "choices" : [
+          "openStreet",
+          "housingCourt"
+        ]
+      },
+      "purchasing" : {
+        "choices" : [
+          "normalOrders",
+          "districtContracts",
+          "cityMakers",
+          "extraSafetyStock"
+        ]
+      },
+      "soundEnclosure" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "stage" : {
+        "choices" : [
+          "grain",
+          "livestock",
+          "vegetables",
+          "cotton",
+          "timber",
+          "coal",
+          "ore",
+          "oil",
+          "stone",
+          "fish",
+          "petrochemical",
+          "plastic",
+          "metal",
+          "steel",
+          "paper",
+          "concrete",
+          "lumber",
+          "minerals",
+          "textiles",
+          "chemicals",
+          "food",
+          "snacks",
+          "beverage",
+          "furniture",
+          "electronics",
+          "vehicle",
+          "medicine",
+          "software",
+          "media",
+          "rooms",
+          "connectivity",
+          "banking",
+          "recreation",
+          "flour",
+          "bread",
+          "preparedMeals",
+          "autoParts",
+          "batteryPack",
+          "microchip",
+          "electricCar",
+          "smartphone",
+          "autoService",
+          "silicaWafer",
+          "logicDie",
+          "dramChip",
+          "nandChip",
+          "computeModule",
+          "displayPanel",
+          "opticalSensor",
+          "vehicleControl",
+          "airframe",
+          "flightElectronics",
+          "orbitalSatellite",
+          "launchVehicle",
+          "launchService",
+          "novelDrug",
+          "biologicDrug",
+          "medicalDevice",
+          "hullBlock",
+          "marineDrive",
+          "marineSystems",
+          "merchantShip",
+          "chipIP",
+          "researchService",
+          "dataService",
+          "aiService",
+          "consulting",
+          "marketData",
+          "creativeIP",
+          "researchReport",
+          "policyAdvice",
+          "soundtrack",
+          "interactiveArt",
+          "gpuDesign",
+          "gpuBoard",
+          "cloudCompute",
+          "foundationModel",
+          "mobileSettlement"
+        ]
+      },
+      "use" : {
+        "choices" : [
+          "cottage",
+          "rowhouse",
+          "apartment",
+          "mixed",
+          "affordable",
+          "tower",
+          "eco",
+          "retail",
+          "department",
+          "hotel",
+          "leisure",
+          "organic",
+          "works",
+          "warehouse",
+          "office",
+          "corporate",
+          "tech",
+          "finance"
+        ]
+      },
+      "waterLoop" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      }
+    },
+    "harbor" : {
+      "bearing" : {
+        "maximum" : 360,
+        "minimum" : -180
+      },
+      "module" : {
+        "choices" : [
+          "fishingDock",
+          "netFarm",
+          "coldStore",
+          "boxBerth",
+          "bulkBerth",
+          "autoRamp",
+          "repairDock",
+          "railGantry",
+          "seaWall",
+          "armourMole",
+          "publicPier",
+          "harborLight",
+          "oceanTerminal"
+        ]
+      }
+    },
+    "information" : {
+      "layer" : {
+        "choices" : [
+          "normal",
+          "police",
+          "fire",
+          "internet",
+          "calls",
+          "congestion",
+          "attainment",
+          "preschool",
+          "primary",
+          "junior",
+          "senior",
+          "bikeHire",
+          "parcelPrice",
+          "geology",
+          "cleanliness",
+          "provision",
+          "windField",
+          "airQuality",
+          "soilQuality",
+          "noiseLevel",
+          "waterQuality",
+          "waterFlow",
+          "groundwater",
+          "relief",
+          "supplier",
+          "customer",
+          "roadSurface",
+          "trafficLoad",
+          "parkingSpace",
+          "powerGrid",
+          "waterGrid",
+          "sewer",
+          "districtHeat",
+          "medical",
+          "burial",
+          "refuse",
+          "fireRisk",
+          "disaster",
+          "crime",
+          "welfare",
+          "transit",
+          "mail",
+          "leisure",
+          "tourism",
+          "outside",
+          "residential",
+          "commerce",
+          "industrial",
+          "offices",
+          "levels",
+          "profit",
+          "population",
+          "happiness",
+          "savings",
+          "vacancies",
+          "age",
+          "freight",
+          "knowledgeSites",
+          "creativeSites",
+          "smartDevices"
+        ]
+      }
+    },
+    "interchange" : {
+      "design" : {
+        "choices" : [
+          "crossSurvey",
+          "crossStraight",
+          "crossOuter",
+          "crossLeaf",
+          "crossFly",
+          "crossTurbine",
+          "crossDiamond"
+        ]
+      },
+      "radius" : {
+        "maximum" : 900,
+        "minimum" : 120
+      },
+      "rise" : {
+        "maximum" : 24,
+        "minimum" : 7
+      }
+    },
+    "ordinance" : {
+      "allowOutside" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "flagFall" : {
+        "maximum" : 2400,
+        "minimum" : 0
+      },
+      "freeTransit" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "green" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "perKm" : {
+        "maximum" : 1500,
+        "minimum" : 0
+      },
+      "stationSecurity" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      }
+    },
+    "road" : {
+      "barrier" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "class" : {
+        "choices" : [
+          "street",
+          "avenue",
+          "freeway",
+          "slip",
+          "rail"
+        ]
+      },
+      "elevation" : {
+        "maximum" : 60,
+        "minimum" : -36
+      },
+      "lighting" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "mode" : {
+        "choices" : [
+          "straight",
+          "arc",
+          "spline",
+          "grid",
+          "engineered",
+          "replace"
+        ]
+      },
+      "profile" : {
+        "choices" : [
+          "automatic",
+          "grade",
+          "bridge",
+          "tunnel",
+          "quay"
+        ]
+      },
+      "right" : {
+        "choices" : [
+          "rightAuto",
+          "rightMixed",
+          "rightDedicated"
+        ]
+      },
+      "trees" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      }
+    },
+    "terrain" : {
+      "brush" : {
+        "choices" : [
+          "raise",
+          "lower",
+          "level",
+          "slope",
+          "soften",
+          "flood",
+          "drain"
+        ]
+      },
+      "radius" : {
+        "maximum" : 160,
+        "minimum" : 5
+      },
+      "strength" : {
+        "maximum" : 20,
+        "minimum" : 1
+      }
+    },
+    "transit" : {
+      "dedicated" : {
+        "choices" : [
+          "false",
+          "true"
+        ]
+      },
+      "extent" : {
+        "choices" : [
+          "localRail",
+          "exitStart",
+          "exitEnd",
+          "exitBoth"
+        ]
+      },
+      "level" : {
+        "choices" : [
+          "deepBore",
+          "subsurface",
+          "atGrade",
+          "viaduct"
+        ]
+      },
+      "mode" : {
+        "choices" : [
+          "bus",
+          "coach",
+          "trolley",
+          "brt",
+          "subway",
+          "train",
+          "freightRail",
+          "monorail",
+          "gondola",
+          "ferry",
+          "helicopter",
+          "blimp",
+          "taxi",
+          "bike",
+          "walking",
+          "airline"
+        ]
+      },
+      "paint" : {
+        "maximum" : 16777215,
+        "minimum" : 0
+      },
+      "vehicle" : {
+        "choices" : [
+          "cityBus",
+          "batteryBus",
+          "intercityBus",
+          "trolleybus",
+          "brtExpress",
+          "feeder8",
+          "articulated16",
+          "fast250",
+          "fast300",
+          "lightMetro",
+          "metroSix",
+          "metroExpress",
+          "commuter",
+          "freightTrain",
+          "straddleBeam",
+          "riverBoat",
+          "waterTaxi",
+          "helicopter",
+          "airship",
+          "aerialCar",
+          "jet",
+          "taxi",
+          "pedestrian",
+          "cycle",
+          "standard120",
+          "fast350"
+        ]
+      }
+    }
+  },
+  "roadUsers" : [
+    "privateCar",
+    "freightTruck",
+    "publicBus",
+    "taxiCab",
+    "rescue",
+    "serviceVan",
+    "cyclist",
+    "pedestrian",
+    "train",
+    "cargoRail",
+    "brtBus",
+    "electricCycle",
+    "motorcycle",
+    "rideHail"
+  ],
+  "stripMinimumCM" : {
+    "brtLane" : 325,
+    "brtPlatform" : 330,
+    "bus" : 260,
+    "drive" : 260,
+    "green" : 50,
+    "nonMotor" : 110,
+    "parking" : 50,
+    "pierReserve" : 360,
+    "railTrack" : 260,
+    "shoulder" : 50,
+    "sidewalk" : 50
+  }
+}

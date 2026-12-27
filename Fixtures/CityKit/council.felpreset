@@ -1,0 +1,16 @@
+{
+  "api": 1,
+  "id": "studio.river.council",
+  "names": {
+    "zh-Hans": "出行政策草案",
+    "en": "Mobility proposal"
+  },
+  "editor": "ordinance",
+  "settings": {
+    "allowOutside": "true",
+    "stationSecurity": "true",
+    "flagFall": "350",
+    "perKm": "225",
+    "freeTransit": "false"
+  }
+}

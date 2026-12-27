@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "org.felicity.valley",
+  "names": {
+    "en": "Riverfold",
+    "zh-Hans": "河谷"
+  },
+  "form": "valley",
+  "seed": 0,
+  "latitude": -31,
+  "rainfall": 1,
+  "relief": 1,
+  "seaLevel": 0,
+  "canopy": 1,
+  "architecture": "american",
+  "start": [
+    -200,
+    -40
+  ],
+  "layout": {
+    "pattern": "terrace",
+    "center": [
+      -3620,
+      -3370
+    ],
+    "degrees": 0,
+    "spacing": 114,
+    "boroughs": [],
+    "transit": true,
+    "blocks": 0
+  },
+  "routes": [],
+  "heights": 0,
+  "minimum": -10,
+  "maximum": 200,
+  "climate": "Cw"
+}

@@ -1,0 +1,16 @@
+{
+  "api": 1,
+  "id": "studio.river.crosscity",
+  "names": {
+    "zh-Hans": "跨城高铁 · 双向延伸",
+    "en": "Cross-city high speed rail"
+  },
+  "editor": "transit",
+  "settings": {
+    "mode": "train",
+    "vehicle": "fast350",
+    "extent": "exitBoth",
+    "level": "viaduct",
+    "paint": "96656"
+  }
+}

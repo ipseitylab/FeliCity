@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "org.felicity.sleet",
+  "names": {
+    "en": "Glacier Sound",
+    "zh-Hans": "苔原冰湾"
+  },
+  "form": "fjord",
+  "seed": 31894,
+  "latitude": 69,
+  "rainfall": 0.84,
+  "relief": 0.83,
+  "seaLevel": -4.8,
+  "canopy": 0.09,
+  "architecture": "european",
+  "start": [
+    -2520,
+    -1730
+  ],
+  "layout": {
+    "pattern": "terrace",
+    "center": [
+      -2520,
+      -1730
+    ],
+    "degrees": -23,
+    "spacing": 135,
+    "boroughs": [],
+    "transit": true,
+    "blocks": 0
+  },
+  "routes": [
+    {
+      "mode": "passengerRail",
+      "points": [
+        [
+          -16378,
+          -10450
+        ],
+        [
+          -7830,
+          -5500
+        ],
+        [
+          -4430,
+          -3250
+        ]
+      ],
+      "capacity": 100,
+      "entering": true,
+      "exiting": true
+    },
+    {
+      "mode": "seaLane",
+      "points": [
+        [
+          -610,
+          16378
+        ],
+        [
+          -890,
+          14100
+        ],
+        [
+          -640,
+          13000
+        ]
+      ],
+      "capacity": 65,
+      "entering": true,
+      "exiting": true
+    }
+  ],
+  "heights": 0,
+  "minimum": -10,
+  "maximum": 200,
+  "climate": "ET"
+}

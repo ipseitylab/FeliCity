@@ -1,0 +1,13 @@
+{
+  "api": 1,
+  "id": "studio.river.school",
+  "names": {
+    "zh-Hans": "大学城 · 自由边界",
+    "en": "University quarter"
+  },
+  "editor": "campus",
+  "settings": {
+    "type": "universityPark",
+    "shape": "campusPolygon"
+  }
+}

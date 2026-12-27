@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "city.street.bollard",
+  "kind": "prop",
+  "budget": "prop",
+  "titleKey": "city.street.bollard.name",
+  "source": {"format":"radialPost","radiusMM":95,"heightMM":950,"sides":[16,10,6,3]},
+  "footprintMM": [190,190],
+  "sockets": [],
+  "dependencies": [],
+  "tags": ["street","pedestrian"],
+  "binding": {"role":"decoration","residents":0,"jobs":0,"powerW":0,"waterMLDay":0,"noiseDB":0,"pollutionMgDay":0},
+  "material": {"tintMask":"r","roughness":0.52,"emissionNits":0}
+}

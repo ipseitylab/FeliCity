@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "id": "city.en",
+  "locale": "en",
+  "namespace": "city",
+  "direction": "ltr",
+  "messages": {
+    "city.street.bollard.name": {"pattern":"Pedestrian bollard","args":{}},
+    "city.fiscal.founding": {"pattern":"Unlimited municipal funds","args":{}},
+    "city.fiscal.accountable": {"pattern":"The city now manages its budget. Opening grant: {grant}.","args":{"grant":"money"}},
+    "city.fiscal.projected": {"pattern":"Projected daily balance: {net}","args":{"net":"money"}},
+    "city.population": {"pattern":"{count, plural, =0 {No residents} one {# resident} other {# residents}}","args":{"count":"integer"}},
+    "city.save.recovered": {"pattern":"Recovered the previous save for {city}.","args":{"city":"text"}},
+    "city.asset.missing": {"pattern":"{count, plural, one {# missing asset} other {# missing assets}}","args":{"count":"integer"}},
+    "city.advisor.ready": {"pattern":"{role, select, engineer {Your engineer} other {Your advisor}} is ready.","args":{"role":"select"}}
+  }
+}

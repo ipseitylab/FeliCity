@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "id": "org.felicity.basalt",
+  "names": {
+    "en": "Red Escarpment",
+    "zh-Hans": "红岩台地"
+  },
+  "form": "mesa",
+  "seed": 6891,
+  "latitude": 35,
+  "rainfall": 0.36,
+  "relief": 0.83,
+  "seaLevel": 0,
+  "canopy": 0.31,
+  "architecture": "heritage",
+  "start": [
+    -2560,
+    2450
+  ],
+  "layout": {
+    "pattern": "orthogonal",
+    "center": [
+      -4000,
+      3000
+    ],
+    "degrees": 20,
+    "spacing": 128,
+    "boroughs": [],
+    "transit": true,
+    "blocks": 0
+  },
+  "routes": [
+    {
+      "mode": "passengerRail",
+      "points": [
+        [
+          -16378,
+          -7400
+        ],
+        [
+          -10220,
+          -6310
+        ],
+        [
+          -4140,
+          -2300
+        ],
+        [
+          -2310,
+          -1630
+        ]
+      ],
+      "capacity": 125,
+      "entering": true,
+      "exiting": true
+    }
+  ],
+  "heights": 0,
+  "minimum": -10,
+  "maximum": 200,
+  "climate": "BW"
+}
