@@ -19,9 +19,9 @@
   <a href="https://github.com/ipseitylab/felicity/issues">Issues</a>
 </p>
 
-![Riverside neighbourhoods and bridges in Alder City · 桤木市的滨河街区与跨河大桥](Docs/Showcase/alder.jpg)
+[![Watch the FeliCity trailer on YouTube · 在 YouTube 观看 FeliCity 宣传片](Docs/Showcase/trailer.svg)](https://www.youtube.com/watch?v=7lqodQwheDw)
 
-<p align="center"><em>Alder City, 2 p.m. · 桤木市，下午两点</em></p>
+<p align="center"><a href="https://www.youtube.com/watch?v=7lqodQwheDw">Watch <em>The Way Home</em> · 观看宣传片《归途》</a> · 0:44</p>
 
 ## English
 
@@ -42,7 +42,7 @@ Run `shasum -a 256 -c SHA256SUMS.txt` in the download folder. Once the checksum 
 | Starting point | Main menu |
 | --- | --- |
 | Plan a neighbourhood | Choose **New City → Riverfold** and start with empty terrain. In the city, open **Help → How to Play → First district**. |
-| Take over the city pictured above | Choose **Explore Cities → Generate a scene → Alder City**. Two metro lines are in service. Start at the transfer station. |
+| Take over [Alder City](#gallery) | Choose **Explore Cities → Generate a scene → Alder City**. Two metro lines are in service. Start at the transfer station. |
 | Design an interchange | Choose **Explore Cities → Hands-on → Rebuild a junction**. Press **H** and select the junction to compare gradients, clearances and costs across designs. |
 
 Switch between English and Simplified Chinese in **Settings → General → Base language**. Press **⌘S** to save a named `.fel` file. To resume a sample city, choose **Explore Cities → Scene saves**. Selecting the original scene card starts a fresh copy.
@@ -68,7 +68,7 @@ FeliCity 面向玩家永久免费。请从 [GitHub Releases](https://github.com/
 | 想从哪里开始 | 主菜单入口 |
 | --- | --- |
 | 规划第一片街区 | **新建城市 → 河谷**。保留空白地形，进入城市后打开 **帮助 → 操作指南 → 第一个街区**。 |
-| 接管上图的城市 | **探索城市 → 生成示例 → 桤木市**。两条地铁线已投入运营，可以直接从换乘站开始。 |
+| 接管[桤木市](#gallery) | **探索城市 → 生成示例 → 桤木市**。两条地铁线已投入运营，可以直接从换乘站开始。 |
 | 设计一座立交 | **探索城市 → 建设练习 → 六向路口改造**。按 **H** 后点选路口，比较各方案的坡度、净空和造价。 |
 
 可在 **设置 → 通用 → 基础语言** 切换中英文。按 **⌘S** 将城市另存为 `.fel`。要接着上次的示例进度游玩，选 **探索城市 → 示例存档**。重新点场景卡片会从头开始。
@@ -115,6 +115,10 @@ swift test -c release --disable-xctest --no-parallel \
 <a name="gallery"></a>
 
 ## In-game gallery · 实机图集
+
+![Riverside neighbourhoods and bridges in Alder City · 桤木市的滨河街区与跨河大桥](Docs/Showcase/alder.jpg)
+
+<p align="center"><em>Alder City, 2 p.m. · 桤木市，下午两点</em></p>
 
 ### A morning in Riverfold · 河谷开局
 
