@@ -19,9 +19,14 @@
   <a href="https://github.com/ipseitylab/felicity/issues">Issues</a>
 </p>
 
-[![Watch the FeliCity trailer on YouTube · 在 YouTube 观看 FeliCity 宣传片](Docs/Showcase/trailer.svg)](https://www.youtube.com/watch?v=7lqodQwheDw)
-
-<p align="center"><a href="https://www.youtube.com/watch?v=7lqodQwheDw">Watch <em>The Way Home</em> · 观看宣传片《归途》</a> · 0:44</p>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=7lqodQwheDw"><img src="Docs/Showcase/trailer.svg" width="49%" alt="Watch The Way Home on YouTube · 在 YouTube 观看宣传片《归途》"></a>
+  <a href="https://youtu.be/JIA3gNFtvuA"><img src="Docs/Showcase/mechanics.svg" width="49%" alt="Watch How Does a City Work? on YouTube · 在 YouTube 观看英文机制宣传片《一座城，如何运转？》"></a>
+</p>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=7lqodQwheDw">Watch <em>The Way Home</em> · 观看宣传片《归途》</a> · 0:44<br>
+  <a href="https://youtu.be/JIA3gNFtvuA">Watch <em>How Does a City Work?</em> · 英文机制宣传片《一座城，如何运转？》</a> · 1:56
+</p>
 
 ## English
 
